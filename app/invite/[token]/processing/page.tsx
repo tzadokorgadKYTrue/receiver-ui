@@ -21,7 +21,7 @@ export default function ProcessingPage({
 
     async function poll() {
       try {
-        const result = await getResult(assessmentId);
+        const result = await getResult(assessmentId as string);
 
         if (cancelled) return;
 
